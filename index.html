@@ -1212,7 +1212,15 @@
       .kpi-val { font-size: 1.03rem; }
     }
   
-    /* Fix contrasto e sfondi Tema Chiaro su banner verdetto, box consigli e KPI */
+    /* Fix contrasto e sfondi Tema Scuro vs Tema Chiaro su banner verdetto, box consigli e KPI */
+    body:not(.light-theme) #verdictBanner {
+      background: rgba(16, 185, 129, 0.17) !important;
+    }
+    body:not(.light-theme) #verdictDesc,
+    body:not(.light-theme) #verdictDesc * {
+      color: #f0f7ff !important;
+      opacity: 1 !important;
+    }
     body.light-theme #verdictBanner {
       background: #ecfdf5 !important;
       border-color: #10b981 !important;
