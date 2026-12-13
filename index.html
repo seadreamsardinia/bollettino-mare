@@ -1211,6 +1211,31 @@
       .primary-actions { grid-template-columns: 1fr; }
       .kpi-val { font-size: 1.03rem; }
     }
+  
+    /* Fix contrasto e sfondi Tema Chiaro su banner verdetto, box consigli e KPI */
+    body.light-theme #verdictBanner {
+      background: #ecfdf5 !important;
+      border-color: #10b981 !important;
+    }
+    body.light-theme #verdictTitle,
+    body.light-theme #verdictDesc,
+    body.light-theme #verdictDesc * {
+      color: #0f172a !important;
+      opacity: 1 !important;
+    }
+    body.light-theme #adviceBox,
+    body.light-theme .kpi-box {
+      background: #f8fafc !important;
+      border-color: #cbd5e1 !important;
+      color: #0f172a !important;
+    }
+    body.light-theme #adviceBox *,
+    body.light-theme .kpi-box .kpi-label,
+    body.light-theme .kpi-box .kpi-val,
+    body.light-theme .kpi-box .kpi-sub {
+      color: #0f172a !important;
+    }
+
   </style>
 </head>
 <body>
