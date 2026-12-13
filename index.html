@@ -9,7 +9,23 @@
   <meta name="apple-mobile-web-app-title" content="Sea Dream Meteo" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="application-name" content="Sea Dream Meteo" />
-  <title>Sea Dream Sardinia • Bollettino Meteo-Marino Sud Sardegna</title>
+  <title>Sea Dream Sardinia • Bollettino Mare &amp; Escursioni Golfo di Cagliari</title>
+  <meta name="description" content="Bollettino meteo-marino live e escursioni in gommone nel Golfo di Cagliari con Sea Dream Sardinia: vento, onde, correnti, marea, fase lunare e 29 punti costa da Teulada a Porto Corallo." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sea Dream Sardinia" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:title" content="Sea Dream Sardinia • Bollettino Mare &amp; Escursioni Golfo di Cagliari" />
+  <meta property="og:description" content="Escursioni in gommone, aperitivi al tramonto e Family Fishing Experience nel Golfo di Cagliari, con meteo-mare live su 29 punti della costa." />
+  <meta property="og:url" content="https://seadreamsardinia.github.io/bollettino-mare/" />
+  <meta property="og:image" content="https://seadreamsardinia.github.io/bollettino-mare/anteprima-seadream.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:image" content="https://seadreamsardinia.github.io/bollettino-mare/anteprima-seadream.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sea Dream Sardinia • Bollettino Mare &amp; Escursioni Golfo di Cagliari" />
+  <meta name="twitter:description" content="Escursioni in gommone, aperitivi al tramonto e Family Fishing Experience nel Golfo di Cagliari, con meteo-mare live su 29 punti della costa." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -939,6 +955,13 @@
       border-color: #bae6fd;
       color: #0f172a;
     }
+    body.light-theme #txtHeroCommercialBox {
+      background: #ecfdf5 !important;
+      border-color: #6ee7b7 !important;
+    }
+    body.light-theme .hero-comm-kicker {
+      color: #047857 !important;
+    }
     body.light-theme .verdict-desc,
     body.light-theme .advice-box,
     body.light-theme .fish-selected-summary,
@@ -947,6 +970,50 @@
     body.light-theme .map-legend,
     body.light-theme .credits-card {
       color: #1e293b;
+    }
+    body.light-theme .shore-disclaimer-note {
+      color: #334155 !important;
+      font-weight: 600;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 6px 9px;
+    }
+    body.light-theme .verdict-banner {
+      background: #f8fafc !important;
+      border-width: 1.5px;
+      border-left-width: 5px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+    body.light-theme .verdict-title {
+      filter: none !important;
+      color: #0f172a !important;
+    }
+    body.light-theme .shelter-badge {
+      filter: none !important;
+      background: #e2e8f0 !important;
+      color: #0f172a !important;
+      border: 1px solid #94a3b8;
+    }
+    body.light-theme .hour-pill span {
+      color: #334155 !important;
+      font-weight: 700;
+    }
+    body.light-theme .hour-pill div[style*="color:#4ce6ff"] {
+      color: #0369a1 !important;
+      font-weight: 800;
+    }
+    body.light-theme .credits-card a {
+      color: #0369a1 !important;
+      text-decoration: underline !important;
+    }
+    body.light-theme .credits-card div[style*="color:#a6c6e3"] {
+      color: #334155 !important;
+    }
+    body.light-theme .back-to-verdict-btn {
+      background: #0f172a;
+      border: 1.5px solid #0284c7;
+      color: #ffffff;
     }
     body.light-theme .advice-box,
     body.light-theme .kpi-box,
@@ -965,6 +1032,11 @@
     }
     body.light-theme .advice-box div[style*="background:rgba(239,68,68"] strong {
       color: #991b1b !important;
+    }
+    body.light-theme #outsideGulfNotice {
+      background: #fffbeb !important;
+      border-color: #d97706 !important;
+      color: #78350f !important;
     }
     body.light-theme .advice-box div[style*="background:rgba(245,158,11"] {
       background: #fffbeb !important;
@@ -996,6 +1068,12 @@
       background: #e0f2fe;
       border-color: #7dd3fc;
       color: #0c4a6e;
+    }
+    body.light-theme .fish-day-badge {
+      background: #fef08a;
+      border-color: #d97706;
+      color: #78350f;
+      font-weight: 800;
     }
     body.light-theme .fish-chart-box {
       background: #0f172a;
@@ -1035,9 +1113,9 @@
     }
     body.light-theme .sponsor-desc { color: #475569; }
     .audarya-logo-img {
-      height: 36px;
+      height: 48px;
       width: auto;
-      max-width: 175px;
+      max-width: 220px;
       object-fit: contain;
       filter: brightness(0) invert(1);
       transition: filter 0.2s ease;
@@ -1077,14 +1155,14 @@
       border-color: #0369a1;
       color: #ffffff;
     }
-    body.light-theme .verdict-title { filter: brightness(0.62) contrast(1.25); }
+    
     body.light-theme .book-cta-btn { color: #ffffff !important; }
     body.light-theme .alt-spot-btn {
       background: #dcfce7;
       border-color: #16a34a;
       color: #166534;
     }
-    body.light-theme .shelter-badge { filter: brightness(0.68) contrast(1.2); }
+    
     body.light-theme .rain-low { background: #e2e8f0; color: #334155; }
     body.light-theme .rain-med { background: #bae6fd; color: #0369a1; }
     body.light-theme .rain-high { background: #fef08a; color: #854d0e; }
@@ -1172,20 +1250,25 @@
         Sea Dream Sardinia
       </div>
       <div class="brand-badge" style="margin-bottom:2px;padding:4px 13px;">
-        <span id="txtBadgeLive">METEO &amp; MARE LIVE</span>
-        <span id="txtBadgeRoute" class="brand-sub-route">Da Teulada a Porto Corallo</span>
+        <span id="txtBadgeLive">BOLLETTINO METEO-MARINO LIVE</span>
+        <span id="txtBadgeRoute" class="brand-sub-route">Monitoraggio Costa Sud-Orientale • Teulada – Porto Corallo</span>
       </div>
     </div>
-    <h1 id="txtMainTitle">Bollettino Escursioni &amp; Servizi in Mare</h1>
-    <div id="txtSubtitle" class="subtitle" style="text-align:center;">
-      <a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Escursioni in Gommone: Golfo di Cagliari, Sella del Diavolo, Aperitivo al Tramonto</a>
-      <a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Family Fishing Experience</a>
-      <a href="tel:+393925776397" target="_top" class="subtitle-line-link" title="Chiama per informazioni su Servizi Luxury / Produzioni">Servizi Luxury / Produzioni</a>
+    <h1 id="txtMainTitle">Bollettino Mare &amp; Vento in Tempo Reale</h1>
+    <div id="txtHeroCommercialBox" class="spots-box" style="margin:6px auto 11px;text-align:center;background:rgba(16,185,129,0.12);border-color:rgba(16,185,129,0.42);">
+      <div style="font-size:0.75rem;font-weight:800;letter-spacing:0.4px;text-transform:uppercase;color:#86f7ca;margin-bottom:3px;" class="hero-comm-kicker">
+        🚤 Attività in Gommone in Esclusiva • Solo Golfo di Cagliari
+      </div>
+      <div id="txtSubtitle" class="subtitle" style="text-align:center;margin-bottom:0;">
+        <a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Escursioni nel Golfo di Cagliari: Sella del Diavolo, Tour Giornaliero, Aperitivo al Tramonto</a>
+        <a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Family Fishing Experience (Pesca per Genitori e Figli nel Golfo di Cagliari)</a>
+        <a href="tel:+393925776397" target="_top" class="subtitle-line-link" title="Chiama per informazioni su Escursioni Personalizzate e Servizi Luxury">Escursioni Personalizzate (fino a Villasimius) • Servizi Luxury &amp; Produzioni</a>
+      </div>
     </div>
     <div class="primary-actions">
-      <a id="txtBtnSite" href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="btn-social btn-site">🌐 Sito Web</a>
+      <a id="txtBtnSite" href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="btn-social btn-site">🌐 Tour Golfo di Cagliari</a>
       <a href="tel:+393925776397" target="_top" class="btn-social btn-call">📞 +39 392 577 6397</a>
-      <a id="waDynamicBtn" href="https://wa.me/393925776397" target="_blank" rel="noopener noreferrer" class="btn-social btn-wa">💬 WhatsApp Info</a>
+      <a id="waDynamicBtn" href="https://wa.me/393925776397" target="_blank" rel="noopener noreferrer" class="btn-social btn-wa">💬 Info Escursioni Cagliari</a>
     </div>
     <div class="secondary-socials">
       <a href="mailto:info@seadreamsardinia.it" target="_top" class="btn-social btn-mini">✉️ Email</a>
@@ -1201,25 +1284,30 @@
 
   <div class="card">
     <div class="section-title">
-      <span id="txtSecZone">🧭 ZONA COSTIERA &amp; ESPERIENZA</span>
+      <span id="txtSecZone">🧭 PUNTO METEO &amp; SIMULAZIONE CONDIZIONI</span>
       <span class="live-pill" id="lastSyncBadge">● Dati Live</span>
     </div>
+    <div id="txtZoneContextNote" class="spots-box" style="margin-top:0;margin-bottom:10px;background:rgba(0,200,235,0.09);border-color:rgba(0,200,235,0.32);">
+      <strong>Strumento meteo-marino gratuito (da Teulada a Porto Corallo):</strong> consulta vento, onde e correnti in 29 punti della costa. <em>Nota:</em> le attività commerciali di Sea Dream Sardinia si svolgono <strong>nel Golfo di Cagliari</strong>.
+    </div>
 
-    <label id="txtLblArea" for="areaSelect">1. TRATTO DI COSTA (DA TEULADA A PORTO CORALLO)</label>
-    <select id="areaSelect" aria-label="Seleziona il tratto di costa" onchange="onAreaChange()"></select>
+    <label id="txtLblArea" for="areaSelect">1. TRATTO DI COSTA PER RILEVAMENTO METEO</label>
+    <select id="areaSelect" aria-label="Seleziona il tratto di costa per rilevamento meteo" onchange="onAreaChange()"></select>
 
-    <label id="txtLblSpot" for="spotSelect">2. LOCALITÀ / SPIAGGIA / APPRODO (OPPURE TOCCA UN PIN SULLA MAPPA)</label>
-    <select id="spotSelect" aria-label="Seleziona la località costiera" onchange="onSpotChange()"></select>
+    <label id="txtLblSpot" for="spotSelect">2. PUNTO METEO / LOCALITÀ (O TOCCA UN PIN SULLA MAPPA)</label>
+    <select id="spotSelect" aria-label="Seleziona il punto meteo" onchange="onSpotChange()"></select>
 
     <div id="spotInfoBox" class="spots-box"></div>
 
-    <label id="txtLblAct" for="activitySelect">3. ATTIVITÀ O SERVIZIO PREVISTO</label>
-    <select id="activitySelect" aria-label="Seleziona l'attività o il servizio" onchange="onActivityChange()">
-      <option id="optExcursion" value="excursion" selected>🚤 Escursione in Gommone &amp; Sosta Bagno</option>
-      <option id="optFamily" value="family_fishing">🎣 Family Fishing Experience (Pesca Didattica in Barca)</option>
-      <option id="optLuxury" value="luxury_services">🎬 Servizi Luxury &amp; Produzioni in Mare (Documentaristi, Ricercatori, Foto/Video)</option>
-      <option id="optShore" value="shore_fishing">🏖️ Info Pesca da Terra (Solo Bollettino Tecnico • Servizio non fornito)</option>
+    <label id="txtLblAct" for="activitySelect">3. SIMULA CONDIZIONI PER ATTIVITÀ</label>
+    <select id="activitySelect" aria-label="Simula condizioni per attività" onchange="onActivityChange()">
+      <option id="optExcursion" value="excursion" selected>🚤 Escursione in Gommone (Servizio attivo nel Golfo di Cagliari)</option>
+      <option id="optFamily" value="family_fishing">🎣 Family Fishing Experience (Servizio attivo nel Golfo di Cagliari)</option>
+      <option id="optLuxury" value="luxury_services">🎬 Escursione Personalizzata / Servizi Luxury &amp; Produzioni</option>
+      <option id="optShore" value="shore_fishing">🏖️ Pesca da Terra (Solo consulta meteo • Servizio non fornito)</option>
     </select>
+
+    <div id="outsideGulfNotice" class="spots-box" style="display:none;margin-top:10px;background:rgba(245,158,11,0.16);border-color:rgba(245,158,11,0.65);color:#fde68a;"></div>
 
     <label id="txtLblHorizon">ORIZZONTE PREVISIONE (OPPURE TOCCA UN'ORA SOTTO)</label>
     <div class="horizon-grid">
@@ -1347,7 +1435,7 @@
   </div>
 
   <div class="card">
-    <div class="section-title"><span id="txtSecMap">🗺️ MAPPA NAUTICA INTERATTIVA (29 TAPPE) &amp; RADAR</span></div>
+    <div class="section-title"><span id="txtSecMap">🗺️ MAPPA METEO &amp; NAUTICA (29 PUNTI) &amp; RADAR</span></div>
     <div class="map-controls">
       <button type="button" class="btn-layer" id="btnSeaMark" onclick="toggleSeamark()">⚓ Carte Nautiche</button>
       <button type="button" class="btn-layer active" id="btnRadar" onclick="toggleRadar()">🌧️ Radar Pioggia Live</button>
@@ -1391,7 +1479,7 @@
     <div class="fish-accordion-body">
       <div class="fish-sub-row">
         <span id="txtFishSub">Curva 24h (tocca una barra per selezionare l'ora)</span>
-        <span class="fish-day-badge" id="fishDayBadge">OGGI</span>
+        <span class="fish-day-badge" id="fishDayBadge">OGGI • --</span>
       </div>
       <div class="fish-chart-box">
         <div class="fish-bars-wrap" id="fishBarsWrap" role="group" aria-label="Grafico orario attività pesci 24 ore"></div>
@@ -1456,8 +1544,8 @@
   <div class="sponsors-grid">
     <a href="https://www.acquasportsud.com/" target="_blank" rel="noopener noreferrer" class="sponsor-card">
       <div id="txtSponsor1Role" class="sponsor-role">SPONSOR TECNICO</div>
-      <div class="aqs-logo-box" style="display:flex;align-items:center;justify-content:center;gap:8px;margin:4px 0 8px;padding:6px 10px;border-radius:12px;background:#030b24;border:1px solid rgba(255,255,255,0.14);">
-        <svg width="76" height="44" viewBox="0 0 130 74" fill="none" aria-label="Logo AQS Acqua Sport sud">
+      <div class="aqs-logo-box" style="display:flex;align-items:center;justify-content:center;gap:12px;width:100%;margin:6px 0 10px;padding:12px 14px;border-radius:14px;background:#030b24;border:1px solid rgba(255,255,255,0.16);">
+        <svg width="108" height="62" viewBox="0 0 130 74" fill="none" aria-label="Logo AQS Acqua Sport sud" style="flex-shrink:0;">
           <!-- Squalo dinamico stilizzato -->
           <path d="M27 3L37 19C46 19 54 22 60 27C55 30 49 32 43 32L46 47L37 35C30 37 25 42 23 49L15 51L17 39C12 37 9 33 10 27L16 25C18 19 22 16 26 15L27 3Z" fill="#ffffff"/>
           <path d="M49 23.5C50.5 23.5 51.8 24.3 52.2 25.3C50.6 25.8 49.2 25.2 48.5 24.3Z" fill="#030b24"/>
@@ -1465,10 +1553,10 @@
           <!-- Coda arcuata che si estende sotto la scritta AQS -->
           <path d="M23 47C34 41 56 38 96 44C102 45 107 47 110 49C104 50 96 49 88 49C69 49 52 51 39 56L41 68L28 56C24 53 22 50 23 47Z" fill="#ffffff"/>
         </svg>
-        <div style="text-align:left;line-height:1;">
-          <div style="font-size:1.58rem;font-weight:900;letter-spacing:2.5px;color:#ffffff;font-family:'Plus Jakarta Sans',Arial,sans-serif;">AQS</div>
-          <div style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:0.78rem;font-weight:700;letter-spacing:0.6px;color:#00a859;margin-top:4px;white-space:nowrap;">
-            ACQUA SPORT <span style="font-size:0.66rem;font-weight:700;color:#00a859;">sud</span>
+        <div style="text-align:left;line-height:1.05;">
+          <div style="font-size:2.05rem;font-weight:900;letter-spacing:3px;color:#ffffff;font-family:'Plus Jakarta Sans',Arial,sans-serif;">AQS</div>
+          <div style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:0.96rem;font-weight:700;letter-spacing:0.7px;color:#00a859;margin-top:5px;white-space:nowrap;">
+            ACQUA SPORT <span style="font-size:0.8rem;font-weight:700;color:#00a859;">sud</span>
           </div>
         </div>
       </div>
@@ -1490,7 +1578,7 @@
     <div style="font-weight:700;color:#ffffff;">
       <a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" style="color:#4ce6ff;text-decoration:none;">Sea Dream Sardinia</a> • P.I. 04227640929
     </div>
-    <div style="margin-top:4px;color:#a6c6e3;">Meteo Reale Open-Meteo &amp; Cartografia OSM / OpenSeaMap • © 2026 Sea Dream Sardinia • v45 – Tutti i diritti riservati.</div>
+    <div style="margin-top:4px;color:#a6c6e3;">Meteo Reale Open-Meteo &amp; Cartografia OSM / OpenSeaMap • © 2026 Sea Dream Sardinia • v58 – Tutti i diritti riservati.</div>
   </div>
 
   <div id="txtLegalFooter" class="footer" style="line-height:1.55;">
@@ -1657,37 +1745,49 @@ function setLanguage(lang) {
   const tLight = document.getElementById("txtThemeLight");
   if (tDark) tDark.textContent = isEn ? "Dark" : "Scuro";
   if (tLight) tLight.textContent = isEn ? "Light" : "Chiaro";
-  document.getElementById("txtBadgeLive").textContent = isEn ? "LIVE WEATHER & SEA" : "METEO & MARE LIVE";
-  document.getElementById("txtBadgeRoute").textContent = isEn ? "From Teulada to Porto Corallo" : "Da Teulada a Porto Corallo";
-  document.getElementById("txtMainTitle").textContent = isEn ? "Boat Tours & Marine Services Bulletin" : "Bollettino Escursioni & Servizi in Mare";
+  document.getElementById("txtBadgeLive").textContent = isEn ? "LIVE MARINE WEATHER BULLETIN" : "BOLLETTINO METEO-MARINO LIVE";
+  document.getElementById("txtBadgeRoute").textContent = isEn ? "South-East Coast Monitoring • Teulada – Porto Corallo" : "Monitoraggio Costa Sud-Orientale • Teulada – Porto Corallo";
+  document.getElementById("txtMainTitle").textContent = isEn ? "Live Sea & Wind Forecast" : "Bollettino Mare & Vento in Tempo Reale";
+
+  const kickerEl = document.querySelector(".hero-comm-kicker");
+  if (kickerEl) {
+    kickerEl.textContent = isEn ? "🚤 Exclusive RIB Boat Tours • Gulf of Cagliari Only" : "🚤 Attività in Gommone in Esclusiva • Solo Golfo di Cagliari";
+  }
 
   document.getElementById("txtSubtitle").innerHTML = isEn
-    ? `<a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">RIB Boat Tours: Gulf of Cagliari, Devil's Saddle, Sunset Aperitif</a>
-       <a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Family Fishing Experience</a>
-       <a href="tel:+393925776397" target="_top" class="subtitle-line-link" title="Call for Luxury Services / Productions info">Luxury Services / Productions</a>`
-    : `<a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Escursioni in Gommone: Golfo di Cagliari, Sella del Diavolo, Aperitivo al Tramonto</a>
-       <a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Family Fishing Experience</a>
-       <a href="tel:+393925776397" target="_top" class="subtitle-line-link" title="Chiama per informazioni su Servizi Luxury / Produzioni">Servizi Luxury / Produzioni</a>`;
+    ? `<a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Gulf of Cagliari Boat Tours: Devil's Saddle, Full Day, Sunset Aperitif</a>
+       <a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Family Fishing Experience (Parents & Kids Fishing in the Gulf of Cagliari)</a>
+       <a href="tel:+393925776397" target="_top" class="subtitle-line-link" title="Call for Custom Tours and Luxury Services info">Custom Boat Tours (up to Villasimius) • Luxury Services & Productions</a>`
+    : `<a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Escursioni nel Golfo di Cagliari: Sella del Diavolo, Tour Giornaliero, Aperitivo al Tramonto</a>
+       <a href="https://www.seadreamsardinia.it" target="_blank" rel="noopener noreferrer" class="subtitle-line-link">Family Fishing Experience (Pesca per Genitori e Figli nel Golfo di Cagliari)</a>
+       <a href="tel:+393925776397" target="_top" class="subtitle-line-link" title="Chiama per informazioni su Escursioni Personalizzate e Servizi Luxury">Escursioni Personalizzate (fino a Villasimius) • Servizi Luxury & Produzioni</a>`;
 
-  document.getElementById("txtBtnSite").textContent = isEn ? "🌐 Website" : "🌐 Sito Web";
+  document.getElementById("txtBtnSite").textContent = isEn ? "🌐 Gulf of Cagliari Tours" : "🌐 Tour Golfo di Cagliari";
+  document.getElementById("waDynamicBtn").textContent = isEn ? "💬 Cagliari Tours Info" : "💬 Info Escursioni Cagliari";
   document.getElementById("txtBtnShare").textContent = isEn ? "📤 Share Bulletin" : "📤 Condividi Bollettino";
   document.getElementById("txtBtnInstall").textContent = isEn ? "📲 Add to Home (App)" : "📲 Salva in Home (App)";
 
-  document.getElementById("txtSecZone").textContent = isEn ? "🧭 COASTAL ZONE & EXPERIENCE" : "🧭 ZONA COSTIERA & ESPERIENZA";
-  document.getElementById("txtLblArea").textContent = isEn ? "1. COASTAL STRETCH (TEULADA TO PORTO CORALLO)" : "1. TRATTO DI COSTA (DA TEULADA A PORTO CORALLO)";
-  document.getElementById("txtLblSpot").textContent = isEn ? "2. LOCATION / BEACH / HARBOR (OR TAP A PIN ON THE MAP)" : "2. LOCALITÀ / SPIAGGIA / APPRODO (OPPURE TOCCA UN PIN SULLA MAPPA)";
-  document.getElementById("txtLblAct").textContent = isEn ? "3. PLANNED ACTIVITY OR SERVICE" : "3. ATTIVITÀ O SERVIZIO PREVISTO";
+  document.getElementById("txtSecZone").textContent = isEn ? "🧭 WEATHER SPOT & ACTIVITY SIMULATION" : "🧭 PUNTO METEO & SIMULAZIONE CONDIZIONI";
+  const zoneNoteEl = document.getElementById("txtZoneContextNote");
+  if (zoneNoteEl) {
+    zoneNoteEl.innerHTML = isEn
+      ? `<strong>Free marine weather tool (Teulada to Porto Corallo):</strong> check wind, waves, and currents across 29 coastal points. <em>Note:</em> Sea Dream Sardinia boat activities operate <strong>in the Gulf of Cagliari</strong>.`
+      : `<strong>Strumento meteo-marino gratuito (da Teulada a Porto Corallo):</strong> consulta vento, onde e correnti in 29 punti della costa. <em>Nota:</em> le attività commerciali di Sea Dream Sardinia si svolgono <strong>nel Golfo di Cagliari</strong>.`;
+  }
+  document.getElementById("txtLblArea").textContent = isEn ? "1. COASTAL STRETCH FOR WEATHER DATA" : "1. TRATTO DI COSTA PER RILEVAMENTO METEO";
+  document.getElementById("txtLblSpot").textContent = isEn ? "2. WEATHER POINT / LOCATION (OR TAP A MAP PIN)" : "2. PUNTO METEO / LOCALITÀ (O TOCCA UN PIN SULLA MAPPA)";
+  document.getElementById("txtLblAct").textContent = isEn ? "3. SIMULATE CONDITIONS FOR ACTIVITY" : "3. SIMULA CONDIZIONI PER ATTIVITÀ";
 
-  document.getElementById("optExcursion").textContent = isEn ? "🚤 RIB Boat Tour & Swim Stop" : "🚤 Escursione in Gommone & Sosta Bagno";
-  document.getElementById("optFamily").textContent = isEn ? "🎣 Family Fishing Experience (Educational Boat Fishing)" : "🎣 Family Fishing Experience (Pesca Didattica in Barca)";
-  document.getElementById("optLuxury").textContent = isEn ? "🎬 Luxury Services & Marine Productions (Filmmakers, Researchers, Photo/Video)" : "🎬 Servizi Luxury & Produzioni in Mare (Documentaristi, Ricercatori, Foto/Video)";
-  document.getElementById("optShore").textContent = isEn ? "🏖️ Shore Fishing Info (Technical Bulletin Only • Service not provided)" : "🏖️ Info Pesca da Terra (Solo Bollettino Tecnico • Servizio non fornito)";
+  document.getElementById("optExcursion").textContent = isEn ? "🚤 RIB Boat Tour (Service active in Gulf of Cagliari)" : "🚤 Escursione in Gommone (Servizio attivo nel Golfo di Cagliari)";
+  document.getElementById("optFamily").textContent = isEn ? "🎣 Family Fishing Experience (Service active in Gulf of Cagliari)" : "🎣 Family Fishing Experience (Servizio attivo nel Golfo di Cagliari)";
+  document.getElementById("optLuxury").textContent = isEn ? "🎬 Custom Boat Tour / Luxury Services & Productions" : "🎬 Escursione Personalizzata / Servizi Luxury & Produzioni";
+  document.getElementById("optShore").textContent = isEn ? "🏖️ Shore Fishing (Weather check only • Service not provided)" : "🏖️ Pesca da Terra (Solo consulta meteo • Servizio non fornito)";
 
   document.getElementById("txtLblHorizon").textContent = isEn ? "FORECAST HORIZON (OR TAP AN HOUR BELOW)" : "ORIZZONTE PREVISIONE (OPPURE TOCCA UN'ORA SOTTO)";
   document.getElementById("btnH0").textContent = isEn ? "NOW" : "ADESSO";
   document.getElementById("btnH3").textContent = isEn ? "+3 HRS" : "+3 ORE";
   document.getElementById("btnH6").textContent = isEn ? "+6 HRS" : "+6 ORE";
-  document.getElementById("btnTomorrow9").textContent = isEn ? "TOMORROW 09" : "DOMANI 09";
+  updateTomorrow09ButtonLabel();
 
   document.getElementById("txtSecBulletin").textContent = isEn ? "⚓ TECHNICAL BULLETIN & OPERATIONAL ADVICE" : "⚓ BOLLETTINO TECNICO & CONSIGLI OPERATIVI";
   document.getElementById("txtKpiWindLbl").textContent = isEn ? "Wind & Gusts" : "Vento & Raffiche";
@@ -1696,7 +1796,7 @@ function setLanguage(lang) {
   document.getElementById("txtKpiRainLbl").textContent = isEn ? "Clouds, Rain & Temp." : "Nuvole, Pioggia & Temp.";
   document.getElementById("txtKpiTideLbl").textContent = isEn ? "Astronomical Tide (South Sardinia)" : "Marea Astronomica (Sud Sardegna)";
 
-  document.getElementById("txtSecMap").textContent = isEn ? "🗺️ INTERACTIVE NAUTICAL MAP (29 SPOTS) & RADAR" : "🗺️ MAPPA NAUTICA INTERATTIVA (29 TAPPE) & RADAR";
+  document.getElementById("txtSecMap").textContent = isEn ? "🗺️ WEATHER &amp; NAUTICAL MAP (29 SPOTS) & RADAR" : "🗺️ MAPPA METEO &amp; NAUTICA (29 PUNTI) & RADAR";
   document.getElementById("btnSeaMark").textContent = isEn ? "⚓ Nautical Charts" : "⚓ Carte Nautiche";
   document.getElementById("btnRadar").textContent = isEn ? "🌧️ Live Rain Radar" : "🌧️ Radar Pioggia Live";
   updateDragButtonLabel();
@@ -2172,6 +2272,64 @@ function getSeasonalSeaTempFallback(month, airTemp) {
   return Number(Math.max(13.0, Math.min(27.5, base + airInfluence)).toFixed(1));
 }
 
+
+function formatFullDateLabel(isoStr, lang) {
+  const isEn = (lang === "en");
+  const datePart = isoStr.slice(0, 10);
+  const [y, m, d] = datePart.split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+  const loc = isEn ? "en-GB" : "it-IT";
+  const wd = new Intl.DateTimeFormat(loc, { weekday: "short", timeZone: "UTC" }).format(dt).replace(".", "");
+  const mo = new Intl.DateTimeFormat(loc, { month: "short", timeZone: "UTC" }).format(dt).replace(".", "");
+  const wdCap = wd.charAt(0).toUpperCase() + wd.slice(1).toLowerCase();
+  const moCap = mo.charAt(0).toUpperCase() + mo.slice(1).toLowerCase();
+  return `${wdCap} ${d} ${moCap}`;
+}
+
+
+function getTomorrowDayDateLabel(lang) {
+  const isEn = (lang === "en");
+  const now = new Date();
+  const parts = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Europe/Rome",
+    year: "numeric", month: "2-digit", day: "2-digit"
+  }).formatToParts(now);
+  const mp = {};
+  parts.forEach(p => { mp[p.type] = p.value; });
+  const tomUtc = new Date(Date.UTC(Number(mp.year), Number(mp.month) - 1, Number(mp.day) + 1, 12, 0, 0));
+  const loc = isEn ? "en-GB" : "it-IT";
+  const wd = new Intl.DateTimeFormat(loc, { weekday: "short", timeZone: "UTC" }).format(tomUtc).replace(".", "");
+  const dayNum = new Intl.DateTimeFormat(loc, { day: "numeric", timeZone: "UTC" }).format(tomUtc);
+  const mo = new Intl.DateTimeFormat(loc, { month: "short", timeZone: "UTC" }).format(tomUtc).replace(".", "");
+  const wdCap = wd.charAt(0).toUpperCase() + wd.slice(1).toLowerCase();
+  const moCap = mo.charAt(0).toUpperCase() + mo.slice(1).toLowerCase();
+  return `${wdCap} ${dayNum} ${moCap}`;
+}
+
+function updateTomorrow09ButtonLabel() {
+  const btn = document.getElementById("btnTomorrow9");
+  if (!btn) return;
+  const isEn = (currentLang === "en");
+  const lbl = getTomorrowDayDateLabel(currentLang);
+  btn.style.lineHeight = "1.22";
+  btn.innerHTML = isEn
+    ? `TOMORROW 09<br><span style="font-size:0.68rem;font-weight:800;opacity:0.92;">${lbl}</span>`
+    : `DOMANI 09<br><span style="font-size:0.68rem;font-weight:800;opacity:0.92;">${lbl}</span>`;
+}
+
+function formatNowDayDateTime(lang) {
+  const isEn = (lang === "en");
+  const now = new Date();
+  const loc = isEn ? "en-GB" : "it-IT";
+  const wd = new Intl.DateTimeFormat(loc, { weekday: "short", timeZone: "Europe/Rome" }).format(now).replace(".", "");
+  const dayNum = new Intl.DateTimeFormat(loc, { day: "numeric", timeZone: "Europe/Rome" }).format(now);
+  const mo = new Intl.DateTimeFormat(loc, { month: "short", timeZone: "Europe/Rome" }).format(now).replace(".", "");
+  const hm = new Intl.DateTimeFormat(loc, { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" }).format(now);
+  const wdCap = wd.charAt(0).toUpperCase() + wd.slice(1).toLowerCase();
+  const moCap = mo.charAt(0).toUpperCase() + mo.slice(1).toLowerCase();
+  return `${wdCap} ${dayNum} ${moCap} • ${hm}`;
+}
+
 function getDayLabels(isoDateStr, todayDateStr) {
   if (isoDateStr <= todayDateStr) {
     return { pillTag: "OGGI", chartPrefix: "" };
@@ -2364,7 +2522,7 @@ async function fetchMarineWeather(lat, lon) {
     if (offBar) offBar.style.display = "none";
 
     if (syncBadge) {
-      syncBadge.textContent = `● Live ${nowTime}`;
+      syncBadge.textContent = `● ${formatNowDayDateTime(currentLang)}`;
       syncBadge.style.color = currentTheme === "light" ? "#047857" : "#86f7ca";
     }
 
@@ -2474,7 +2632,7 @@ function renderHourlyStrip() {
       renderCurrentHour();
     };
     div.innerHTML = `<div class="status-bar-top" style="background:${barColor};"></div>
-                     <div class="day-tag">${currentLang === "en" ? (h.isTomorrow ? "TOMORROW" : "TODAY") : (h.dayPillTag || (h.isTomorrow ? "DOMANI" : "OGGI"))}</div>
+                     <div class="day-tag">${formatFullDateLabel(h.time, currentLang)}</div>
                      <div style="font-size:0.75rem;color:#dce8f5;font-weight:700">${dayIcon} ${hhStr}</div>
                      <div style="font-size:0.93rem;font-weight:800;margin:2px 0">${Math.round(h.wind)} kt <span style="font-size:0.71rem;color:#a6c6e3">${compass}</span></div>
                      <div style="font-size:0.73rem;color:#4ce6ff">${h.wave.toFixed(1)} m</div>
@@ -2511,9 +2669,8 @@ function renderCurrentHour() {
     ? (h.isTomorrow ? "Tomorrow" : "Today")
     : (h.dayPillTag === "OGGI" ? "Oggi" : (h.dayPillTag === "DOMANI" ? "Domani" : (h.chartDayPrefix ? h.chartDayPrefix.trim() : "Domani")));
   const nowRomeClock = new Intl.DateTimeFormat("it-IT", { timeZone: "Europe/Rome", hour: "2-digit", minute: "2-digit" }).format(new Date());
-  const dayLabel = (selectedHourIdx === 0 && h.dayPillTag === "OGGI")
-    ? (isEn ? `Now ${nowRomeClock} (slot ${hhStr})` : `Adesso ${nowRomeClock} (fascia ${hhStr})`)
-    : `${dayPrefixWord} ${hhStr}`;
+  const fullDateStr = formatFullDateLabel(h.time, currentLang);
+  const dayLabel = `${fullDateStr} • ${hhStr}`;
   const dayTime = isDaylightRome(month, day, hour, minute);
   const isSquidSeason = (month >= 9 || month <= 3);
 
@@ -2531,14 +2688,28 @@ function renderCurrentHour() {
   const spotDescText = isEn ? (SPOT_DESC_EN[currentSpot.id] || currentSpot.desc) : currentSpot.desc;
   document.getElementById("spotInfoBox").innerHTML = `${spotDescText}<br>${shelterHtml}`;
 
+  const isInGulfOperatingArea = (currentSpot.id >= 9 && currentSpot.id <= 21);
+  const cleanSpotNameIt = currentSpot.name.replace(/^\d+\.\s*/, "");
+  const outsideNoticeEl = document.getElementById("outsideGulfNotice");
+  if (outsideNoticeEl) {
+    if (!isInGulfOperatingArea && activity !== "shore_fishing") {
+      outsideNoticeEl.style.display = "block";
+      outsideNoticeEl.innerHTML = isEn
+        ? `ℹ️ <strong>Weather-only spot (${cleanSpotNameIt}):</strong> Sea Dream Sardinia boat tours and the <em>Family Fishing Experience</em> depart and operate in the <strong>Gulf of Cagliari</strong>. <br><button type="button" class="alt-spot-btn" style="margin-top:6px;" onclick="jumpToSpotById(9)">📍 Switch weather view to Marina Piccola (Gulf of Cagliari) →</button>`
+        : `ℹ️ <strong>Punto solo meteo (${cleanSpotNameIt}):</strong> le escursioni in gommone e la <em>Family Fishing Experience</em> di Sea Dream Sardinia partono e si svolgono nel <strong>Golfo di Cagliari</strong>. <br><button type="button" class="alt-spot-btn" style="margin-top:6px;" onclick="jumpToSpotById(9)">📍 Passa al meteo di Marina Piccola (Golfo di Cagliari) →</button>`;
+    } else {
+      outsideNoticeEl.style.display = "none";
+    }
+  }
+
   const actLabel = activity === "excursion"
     ? "un'escursione in gommone"
     : activity === "family_fishing"
       ? "una Family Fishing Experience"
       : activity === "luxury_services"
-        ? "un servizio luxury / produzione foto-video o ricerca in mare"
-        : "informazioni sui servizi in mare";
-  const waText = encodeURIComponent(`Ciao Sea Dream Sardinia! Ho controllato il bollettino per ${currentSpot.name} (${dayLabel}) e vorrei informazioni per ${actLabel}.`);
+        ? "un'escursione personalizzata o un servizio dedicato in mare"
+        : "le vostre uscite in gommone";
+  const waText = encodeURIComponent(`Ciao Sea Dream Sardinia! Ho controllato il bollettino per Cagliari e vorrei informazioni per ${actLabel}.`);
   const waHref = `https://wa.me/393925776397?text=${waText}`;
   document.getElementById("waDynamicBtn").href = waHref;
 
@@ -2651,7 +2822,7 @@ function renderCurrentHour() {
 
     if (h.wind <= 12 && effWave <= 0.6 && h.rainProb < 60) {
       banner.style.borderColor = "#10b981";
-      banner.style.background = "rgba(16, 185, 129, 0.17)";
+      banner.style.background = currentTheme === "light" ? "#f0fdf4" : "rgba(16, 185, 129, 0.17)";
       banner.classList.add("glow-safe");
       vTitle.style.color = "#86f7ca";
       if (!dayTime) {
@@ -2662,7 +2833,7 @@ function renderCurrentHour() {
         vTitle.textContent = `🟢 MARE IDEALE PER ESCURSIONE (${dayLabel.toUpperCase()})`;
       }
       vDesc.textContent = `Navigazione molto confortevole (${windKmh} km/h da ${degToCompass(h.wDir)}, onda ${h.wave.toFixed(2)}m).${bathNote}`;
-      vCta.innerHTML = `<a href="${waHref}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">💬 Prenota o chiedi disponibilità per ${dayLabel} →</a>`;
+      vCta.innerHTML = `<a href="${waHref}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">💬 Chiedi disponibilità nel Golfo di Cagliari (${dayLabel}) →</a>`;
     } else if (h.wind <= 16 && effWave <= 0.95) {
       banner.style.borderColor = "#f59e0b";
       banner.style.background = "rgba(245, 158, 11, 0.16)";
@@ -2711,7 +2882,7 @@ function renderCurrentHour() {
       vTitle.style.color = "#86f7ca";
       vTitle.textContent = `🟢 PERFETTO PER FAMILY FISHING (${dayLabel.toUpperCase()})`;
       vDesc.textContent = `Mare calmo (${h.wave.toFixed(2)}m) e vento leggero (${windKmh} km/h): massimo comfort a bordo per bambini e principianti, zero rischio mal di mare.`;
-      vCta.innerHTML = `<a href="${waHref}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">🎣 Prenota Family Fishing per ${dayLabel} →</a>`;
+      vCta.innerHTML = `<a href="${waHref}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">🎣 Prenota Family Fishing nel Golfo di Cagliari (${dayLabel}) →</a>`;
     } else if (h.wind <= 14 && h.wave <= 0.75) {
       banner.style.borderColor = "#f59e0b";
       banner.style.background = "rgba(245, 158, 11, 0.16)";
@@ -2728,7 +2899,7 @@ function renderCurrentHour() {
 
     let fishingTech = "";
     const rangeNoticeIt = `<div style="margin-top:6px;padding:6px 9px;border-radius:8px;background:rgba(0,200,235,0.1);border:1px solid rgba(0,200,235,0.28);font-size:0.75rem;">
-      🧭 <strong>Area operativa:</strong> uscite didattiche e tecniche svolte sugli spot costieri entro le <strong>6 miglia</strong> (sempre entro il limite massimo delle 12 miglia).
+      🧭 <strong>Area operativa Family Fishing Experience:</strong> uscite in gommone nel <strong>Golfo di Cagliari</strong> su fondali e spot costieri dedicati.
     </div>`;
     if (dayTime) {
       if (h.curr <= 0.55 && h.wind <= 11) {
@@ -2773,7 +2944,7 @@ function renderCurrentHour() {
       banner.classList.add("glow-safe");
       vTitle.style.color = "#86f7ca";
       vTitle.textContent = `🟢 CONDIZIONI OTTIMALI PER PRODUZIONI & SERVIZI LUXURY (${dayLabel.toUpperCase()})`;
-      vDesc.textContent = `Piattaforma stabile e asciutta (${windKmh} km/h da ${degToCompass(h.wDir)}, onda ${h.wave.toFixed(2)}m, zero spruzzi). Ideale per riprese foto/video, droni, campionamenti scientifici e trasferimenti riservati.`;
+      vDesc.textContent = `Piattaforma stabile e asciutta (${windKmh} km/h da ${degToCompass(h.wDir)}, onda ${h.wave.toFixed(2)}m, navigazione asciutta e confortevole). Ideale per riprese foto/video, droni, campionamenti scientifici e trasferimenti riservati.`;
       vCta.innerHTML = `<a href="${waHref}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">🎬 Richiedi preventivo / disponibilità per ${dayLabel} →</a>`;
     } else if (h.wind <= 14 && effWave <= 0.75 && h.rainProb < 65) {
       banner.style.borderColor = "#f59e0b";
@@ -2854,7 +3025,7 @@ function renderCurrentHour() {
             <li><strong>3. Light Rock Fishing (LRF):</strong> in area portuale illuminata con testine piombate leggere e gomme fluorescenti.</li>
           </ul>`;
     }
-    adviceBox.innerHTML = shoreTech + fishingRegulatoryAlert + `<div style="font-size:0.74rem;color:#a6c6e3;margin-top:6px;">ℹ️ <em>Strumento informativo gratuito per gli appassionati: Sea Dream Sardinia effettua esclusivamente uscite e servizi in barca.</em></div>`;
+    adviceBox.innerHTML = shoreTech + fishingRegulatoryAlert + `<div class="shore-disclaimer-note" style="font-size:0.74rem;color:#a6c6e3;margin-top:6px;">ℹ️ <em>Strumento informativo gratuito per gli appassionati: Sea Dream Sardinia effettua esclusivamente uscite e servizi in barca.</em></div>`;
   }
 
   if (isEn) {
@@ -2869,8 +3040,14 @@ function renderCurrentHour() {
     const pressTrendEn = deltaP >= 1.2 ? "↗ Rising" : (deltaP <= -1.2 ? "↘ Falling" : "→ Steady");
     document.getElementById("kpiTempSub").textContent = `Air ${h.temp.toFixed(1)}°C • Water ${wTempEn.toFixed(1)}°C • ${pressVal} hPa (${pressTrendEn})`;
 
-    const cleanSpotNameEn = currentSpot.name.replace(/^\d+\.\s*/, "");
-    const waTextEn = encodeURIComponent(`Hi Sea Dream Sardinia! I checked the marine bulletin for ${cleanSpotNameEn} (${dayLabel}) and would like info about ${activity === "excursion" ? "a RIB boat tour" : activity === "family_fishing" ? "a Family Fishing Experience" : activity === "luxury_services" ? "luxury services / marine production" : "your boat services"}.`);
+    const actLabelEn = activity === "excursion"
+      ? "a RIB boat tour"
+      : activity === "family_fishing"
+        ? "a Family Fishing Experience"
+        : activity === "luxury_services"
+          ? "a custom boat tour or bespoke marine service"
+          : "your RIB boat tours";
+    const waTextEn = encodeURIComponent(`Hi Sea Dream Sardinia! I checked the forecast for Cagliari and would like info about ${actLabelEn}.`);
     const waHrefEn = `https://wa.me/393925776397?text=${waTextEn}`;
     document.getElementById("waDynamicBtn").href = waHrefEn;
 
@@ -2921,7 +3098,7 @@ function renderCurrentHour() {
             ? `🟢 IDEAL SEA FOR COASTAL BOAT TOUR (${dayLabel.toUpperCase()})`
             : `🟢 IDEAL SEA FOR BOAT EXCURSION (${dayLabel.toUpperCase()})`;
         vDesc.textContent = `Very comfortable navigation (${windKmh} km/h from ${degToCompass(h.wDir)}, wave ${h.wave.toFixed(2)}m).${bathEn}`;
-        vCta.innerHTML = `<a href="${waHrefEn}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">💬 Book or check availability for ${dayLabel} →</a>`;
+        vCta.innerHTML = `<a href="${waHrefEn}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">💬 Check availability in Gulf of Cagliari (${dayLabel}) →</a>`;
       } else if (h.wind <= 16 && effWave <= 0.95) {
         vTitle.textContent = `🟡 SHELTERED COASTAL ROUTE RECOMMENDED (${dayLabel.toUpperCase()})`;
         vDesc.textContent = `Moderate breeze (${windKmh} km/h) and ${h.wave.toFixed(2)}m waves.${rainAlertEn} Stay close to leeward sheltered coves.${bathEn}`;
@@ -2944,7 +3121,7 @@ function renderCurrentHour() {
       if (h.wind <= 11 && h.wave <= 0.5 && h.rainProb < 55) {
         vTitle.textContent = `🟢 PERFECT FOR FAMILY FISHING (${dayLabel.toUpperCase()})`;
         vDesc.textContent = `Calm sea (${h.wave.toFixed(2)}m) and light wind (${windKmh} km/h): maximum comfort on board for kids and beginners.`;
-        vCta.innerHTML = `<a href="${waHrefEn}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">🎣 Book Family Fishing for ${dayLabel} →</a>`;
+        vCta.innerHTML = `<a href="${waHrefEn}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">🎣 Book Family Fishing in Gulf of Cagliari (${dayLabel}) →</a>`;
       } else if (h.wind <= 14 && h.wave <= 0.75) {
         vTitle.textContent = `🟡 BOAT FISHING WITH CAUTION (${dayLabel.toUpperCase()})`;
         vDesc.textContent = `Light swell (${h.wave.toFixed(2)}m) and ${windKmh} km/h wind.${rainAlertEn} Anchor in sheltered nearshore waters.`;
@@ -2962,13 +3139,13 @@ function renderCurrentHour() {
           <li><strong>3. Vertical Jigging / Slow Pitch / Inchiku:</strong> ${driftVerticalEn}</li>
         </ul>
         <div style="margin-top:6px;padding:6px 9px;border-radius:8px;background:rgba(0,200,235,0.1);border:1px solid rgba(0,200,235,0.28);font-size:0.75rem;">
-          🧭 <strong>Operating Area:</strong> all fishing spots are within <strong>6 nautical miles</strong> from shore (strictly within the 12 NM limit).
+          🧭 <strong>Family Fishing Operating Area:</strong> tours operate in the <strong>Gulf of Cagliari</strong> across dedicated coastal spots.
         </div>${altBtnEn}` + regAlertEn;
     } else if (activity === "luxury_services") {
       const effWave = exposed ? h.wave : h.wave * 0.65;
       if (h.wind <= 10 && effWave <= 0.45 && h.rainProb < 40) {
         vTitle.textContent = `🟢 OPTIMAL FOR PRODUCTIONS & LUXURY SERVICES (${dayLabel.toUpperCase()})`;
-        vDesc.textContent = `Stable, dry platform (${windKmh} km/h from ${degToCompass(h.wDir)}, wave ${h.wave.toFixed(2)}m, zero spray). Ideal for photo/video shoots, drones, scientific research, and VIP transfers.`;
+        vDesc.textContent = `Stable, dry platform (${windKmh} km/h from ${degToCompass(h.wDir)}, wave ${h.wave.toFixed(2)}m, dry, comfortable cruising). Ideal for photo/video shoots, drones, scientific research, and VIP transfers.`;
         vCta.innerHTML = `<a href="${waHrefEn}" target="_blank" rel="noopener noreferrer" class="book-cta-btn">🎬 Request quote / availability for ${dayLabel} →</a>`;
       } else if (h.wind <= 14 && effWave <= 0.75 && h.rainProb < 65) {
         vTitle.textContent = `🟡 OPERATIONAL ON SHELTERED SIDE (${dayLabel.toUpperCase()})`;
@@ -3001,7 +3178,7 @@ function renderCurrentHour() {
           <li><strong>1. Surfcasting / Beach Ledgering:</strong> on sandy beaches targeting seabass, seabream, and striped seabream.</li>
           <li><strong>2. Coastal Spinning:</strong> from rocky points and river mouths with minnows and soft lures.</li>
           <li><strong>3. Bolognese Float Fishing / Eging:</strong> from sheltered piers and breakwaters.</li>
-        </ul>` + regAlertEn + `<div style="font-size:0.74rem;color:#a6c6e3;margin-top:6px;">ℹ️ <em>Free informational tool for anglers: Sea Dream Sardinia exclusively operates boat tours and marine services.</em></div>`;
+        </ul>` + regAlertEn + `<div class="shore-disclaimer-note" style="font-size:0.74rem;color:#a6c6e3;margin-top:6px;">ℹ️ <em>Free informational tool for anglers: Sea Dream Sardinia exclusively operates boat tours and marine services.</em></div>`;
     }
   }
 }
@@ -3598,7 +3775,17 @@ function renderFishActivityModule() {
 
   if (titleEl) titleEl.textContent = isEn ? "BEST TIMES & FISH ACTIVITY" : "ORARI MIGLIORI & ATTIVITÀ PESCI";
   if (subEl) subEl.textContent = isEn ? "24h Curve (tap a bar to select the hour)" : "Curva 24h (tocca una barra per selezionare l'ora)";
-  if (badgeEl) badgeEl.textContent = isEn ? (isTomorrowDay ? "TOMORROW" : "TODAY") : (curH.dayPillTag || (isTomorrowDay ? "DOMANI" : "OGGI"));
+  if (badgeEl) {
+    const fullDtUpper = formatFullDateLabel(curH.time, currentLang).toUpperCase();
+    if (isEn) {
+      const prefixEn = (curH.dayPillTag === "OGGI") ? "TODAY" : (isTomorrowDay ? "TOMORROW" : "");
+      badgeEl.textContent = prefixEn ? `${prefixEn} • ${fullDtUpper}` : fullDtUpper;
+    } else {
+      const tagIt = curH.dayPillTag || (isTomorrowDay ? "DOMANI" : "OGGI");
+      const prefixIt = (tagIt === "OGGI" || tagIt === "DOMANI") ? tagIt : "";
+      badgeEl.textContent = prefixIt ? `${prefixIt} • ${fullDtUpper}` : fullDtUpper;
+    }
+  }
   if (legHighEl) legHighEl.textContent = isEn ? "High (≥70%)" : "Alta (≥70%)";
   if (legMedEl) legMedEl.textContent = isEn ? "Medium" : "Media";
   if (legLowEl) legLowEl.textContent = isEn ? "Low" : "Bassa";
@@ -3838,9 +4025,7 @@ function shareCurrentBulletin() {
   const h = hourlyData[selectedHourIdx];
   const isEn = (currentLang === "en");
   const { hhStr } = parseRomeIso(h.time);
-  const dayWord = isEn
-    ? (h.isTomorrow ? "Tomorrow" : "Today")
-    : (h.dayPillTag === "OGGI" ? "Oggi" : (h.dayPillTag === "DOMANI" ? "Domani" : (h.chartDayPrefix ? h.chartDayPrefix.trim() : "Domani")));
+  const dayWord = formatFullDateLabel(h.time, currentLang);
   const windKmh = Math.round(h.wind * 1.852);
   const titleText = document.getElementById("verdictTitle").textContent;
   const shareUrl = window.location.href.startsWith("http") ? window.location.href : "https://www.seadreamsardinia.it";
@@ -3952,6 +4137,7 @@ window.addEventListener("DOMContentLoaded", () => {
     }
   } catch (e) {}
   initLightPwaManifest();
+  updateTomorrow09ButtonLabel();
   initSelectors();
   initMap();
   moonLiveTimer = setInterval(() => {
